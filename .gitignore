@@ -1,0 +1,46 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.env
+frontend/android/app/google-services.json
+frontend/ios/Runner/GoogleService-Info.plist
+frontend/lib/firebase_options.dart
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Node / Backend
+node_modules/
+backend/data/
+backend/startup_err.txt
+
+# Flutter / Dart / Build artifacts
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/analyze_output*.txt
+frontend/build_err*.txt
+frontend/build_output.log
+frontend/pubget*.txt
+frontend/android/local.properties
+
+# Android SDK & temp files accidentally placed in repo root
+.temp/
+licenses/
+sources/
+
+# Duplicate legacy folder
+travo_flutter/
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# JVM crash / replay logs & generic logs
+hs_err_pid*.log
+replay_pid*.log
+*.log

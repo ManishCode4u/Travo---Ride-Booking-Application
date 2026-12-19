@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>QuickGo Home Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config"> 
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto bg-white dark:bg-background-dark shadow-2xl overflow-x-hidden">
+<header class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-primary flex items-center justify-center rounded-full size-10 text-white">
+<span class="material-symbols-outlined">person</span>
+</div>
+</div>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 ml-2">QuickGo</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-[#111318] dark:text-white">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<section class="px-4 pt-4 pb-2">
+<h2 class="text-[#111318] dark:text-white tracking-tight text-[28px] font-bold leading-tight text-left">
+                Where do you want to go or send a package?
+            </h2>
+</section>
+<section class="px-4 py-3">
+<div class="flex items-center gap-3 bg-gray-100 dark:bg-slate-800 p-4 rounded-2xl border border-transparent active:border-primary/30 transition-all cursor-pointer shadow-sm">
+<span class="material-symbols-outlined text-primary font-bold">search</span>
+<span class="text-[#616f89] dark:text-slate-400 text-lg font-medium">Where to?</span>
+<div class="ml-auto flex items-center gap-2 border-l border-gray-300 dark:border-slate-600 pl-3">
+<span class="material-symbols-outlined text-gray-500 text-xl">schedule</span>
+<span class="text-[#111318] dark:text-white text-sm font-semibold">Now</span>
+<span class="material-symbols-outlined text-gray-500 text-lg">keyboard_arrow_down</span>
+</div>
+</div>
+</section>
+<div class="flex flex-col gap-4 p-4">
+<div class="group flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white dark:bg-slate-800 overflow-hidden border border-gray-100 dark:border-slate-700">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover relative" data-alt="Modern delivery motorcycle with a storage box" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY7_d6PEVNMzYSIWSL_uVGS92eIEmnY9PReVVJkQsPk2_hEgL_h_j9k_7oY1DeX9jjhVlp3SZ0Jmh0SJ_9LhMp6QoFw3q1QDG4Srbp0Z9WB4OYVYDpM32-hwp6Spttakp8lTxaRY0y6TKzyvdXGZwRRb2OfuHety8KWbqxM8C7ioRmaCV9yGr3umWClSd27c_YHwJtUNjbCupewMScrP6W2AhWBlRkucNgCKpa52WK5KMZR1x1EkonvDcgiJGs5orrFOEkEpNVnqA");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex w-full flex-col items-stretch justify-center gap-1 p-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">package_2</span>
+<p class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Samaan Delivery</p>
+</div>
+<div class="flex items-end gap-3 justify-between">
+<p class="text-[#616f89] dark:text-slate-400 text-sm font-normal leading-normal max-w-[60%]">Send parcels, groceries, and documents instantly.</p>
+<button class="flex min-w-[110px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal transition-transform active:scale-95">
+<span class="truncate">Book Delivery</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white dark:bg-slate-800 overflow-hidden border border-gray-100 dark:border-slate-700">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover relative" data-alt="Sleek white car on a city street" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJ6-WO-wgr7MFfrd_spX6qB3NYHe-osg2llxGcXJkLkTQop4gdYDHeGyXyC4j5geK7qpweUtm6phTRCIUSbQHdGjr8kZfqBqoQlgT6FUQXk5gzn8aIKCQ7C2iCtSXk8RpgptjdmVArDWhliTGvNzPCLO9VFgGdGCv9yv_Zi4ycaYXRL0cPaNsNJLQlFsm6nPvpZcpyRBfVwBYKBigrZ_EbyA2DfupBmU2MFCo5M2pXKvAmJ5K1WbN_ewSOuLcwkofI-WagvDbaU4o");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex w-full flex-col items-stretch justify-center gap-1 p-4">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">directions_car</span>
+<p class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Ride Booking</p>
+</div>
+<div class="flex items-end gap-3 justify-between">
+<p class="text-[#616f89] dark:text-slate-400 text-sm font-normal leading-normal max-w-[60%]">Book Bike, Auto, or Car rides with ease.</p>
+<button class="flex min-w-[110px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal transition-transform active:scale-95">
+<span class="truncate">Book Ride</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-2 pt-4">Quick options</h3>
+</div>
+<div class="grid grid-cols-3 gap-3 px-4 pb-6">
+<div class="flex flex-col items-center justify-center bg-white dark:bg-slate-800 p-4 rounded-xl border border-gray-100 dark:border-slate-700 shadow-sm active:bg-gray-50 transition-colors cursor-pointer">
+<div class="bg-primary/10 p-3 rounded-full mb-2">
+<span class="material-symbols-outlined text-primary">pedal_bike</span>
+</div>
+<span class="text-[#111318] dark:text-white text-sm font-semibold">Bike</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-white dark:bg-slate-800 p-4 rounded-xl border border-gray-100 dark:border-slate-700 shadow-sm active:bg-gray-50 transition-colors cursor-pointer">
+<div class="bg-primary/10 p-3 rounded-full mb-2">
+<span class="material-symbols-outlined text-primary">electric_rickshaw</span>
+</div>
+<span class="text-[#111318] dark:text-white text-sm font-semibold">Auto</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-white dark:bg-slate-800 p-4 rounded-xl border border-gray-100 dark:border-slate-700 shadow-sm active:bg-gray-50 transition-colors cursor-pointer">
+<div class="bg-primary/10 p-3 rounded-full mb-2">
+<span class="material-symbols-outlined text-primary">directions_car</span>
+</div>
+<span class="text-[#111318] dark:text-white text-sm font-semibold">Car</span>
+</div>
+</div>
+<div class="px-4 pb-20">
+<div class="relative overflow-hidden bg-primary rounded-xl p-6 text-white">
+<div class="relative z-10">
+<p class="text-white/80 text-xs font-bold uppercase tracking-wider mb-1">Limited Time Offer</p>
+<h4 class="text-2xl font-bold mb-2">Get 20% off on your first ride</h4>
+<p class="text-white/90 text-sm mb-4">Valid on all car and auto bookings this week.</p>
+<button class="bg-white text-primary px-4 py-2 rounded-lg text-sm font-bold shadow-sm active:scale-95 transition-transform">
+                        Claim Now
+                    </button>
+</div>
+<div class="absolute top-[-20%] right-[-10%] w-40 h-40 bg-white/10 rounded-full blur-2xl"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-20 h-20 bg-black/10 rounded-full blur-xl"></div>
+</div>
+</div>
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white dark:bg-background-dark border-t border-gray-200 dark:border-slate-800 flex justify-around items-center py-3 px-6 z-20">
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-bold mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center text-slate-400">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+<span class="text-[10px] font-medium mt-1">Activity</span>
+</button>
+<button class="flex flex-col items-center text-slate-400">
+<span class="material-symbols-outlined text-[24px]">account_balance_wallet</span>
+<span class="text-[10px] font-medium mt-1">Wallet</span>
+</button>
+<button class="flex flex-col items-center text-slate-400">
+<span class="material-symbols-outlined text-[24px]">account_circle</span>
+<span class="text-[10px] font-medium mt-1">Profile</span>
+</button>
+</nav>
+</div>
+
+</body></html>
